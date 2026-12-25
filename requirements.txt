@@ -1,0 +1,14 @@
+numpy
+matplotlib
+SimpleITK
+torch>=2.0.0
+torchvision
+tqdm
+scikit-learn
+tensorboard
+plotly
+scikit-image
+pandas
+kaleido
+pandas_stub
+seaborn
